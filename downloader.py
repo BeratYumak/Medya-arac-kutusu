@@ -94,7 +94,7 @@ def convert_heic():
     # Çıktı dizini
     output_dir = Prompt.ask(
         "[bold yellow]Çıktı dizini[/]",
-        default=os.path.join(os.getcwd(), "converted"),
+        default=os.path.join(os.path.expanduser("~"), "converted"),
     )
     os.makedirs(output_dir, exist_ok=True)
 
@@ -402,7 +402,7 @@ def video_download_flow():
     # İndirme dizini
     output_dir = Prompt.ask(
         "[bold yellow]İndirme dizini[/]",
-        default=os.path.join(os.getcwd(), "Downloads"),
+        default=os.path.join(os.path.expanduser("~"), "Downloads"),
     )
     os.makedirs(output_dir, exist_ok=True)
 
